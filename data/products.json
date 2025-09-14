@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Nexxa Vision Phone",
+    "price": "$999",
+    "description": "Flagship smartphone with edge-to-edge display and AI-enhanced camera.",
+    "image": "/product-1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Nexxa AirBuds",
+    "price": "$199",
+    "description": "Wireless earbuds with immersive surround sound and noise cancellation.",
+    "image": "/product-2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Nexxa UltraBook",
+    "price": "$1599",
+    "description": "Lightweight laptop with powerful performance and all-day battery.",
+    "image": "/product-3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Nexxa SmartWatch",
+    "price": "$299",
+    "description": "Stylish smartwatch with fitness tracking and seamless phone integration.",
+    "image": "/product-4.jpg"
+  }
+]
